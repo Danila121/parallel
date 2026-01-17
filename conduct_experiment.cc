@@ -4,7 +4,6 @@
 #include	<vector>
 #include	<thread>
 #include	<iomanip>
-
 extern "C" {
 	#include "sums.h"
 }
@@ -21,7 +20,7 @@ struct exp_result {
 	double time, speedUp, efficiency;
 	unsigned T, result;
 };
-
+unsigned sum_fs (const unsigned* v, size_t n);
 
 
 auto generate (size_t n)
@@ -106,6 +105,7 @@ main ()
 		SUM_COMMAND (autoreduce),
 		SUM_COMMAND (rr_fs),
 		SUM_COMMAND (rr_fs_partial_t),
+		SUM_COMMAND (fs)
 	};
 
 	std::cout << "Algorithm,Nthreads,Time(ms),SpeedUp,Efficiency,Result\n";

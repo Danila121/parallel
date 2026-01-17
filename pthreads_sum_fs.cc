@@ -39,7 +39,7 @@ unsigned sum_fs (const unsigned* v, size_t n)
 			workers[t].join();
 
 		for (size_t i = 0; i < P; ++i)
-			result += partial_sums[i];
+			result += partial_sums[i].v;
 	}
 
 	return result;

@@ -30,7 +30,7 @@ executable := conduct_experiment
 .PHONY : all
 all: $(executable) 
 
-$(executable) : conduct_experiment.o sums.o conf_thrd_pool.o
+$(executable) : conduct_experiment.o sums.o conf_thrd_pool.o pthreads_sum_fs.o
 	$(CXX) $(ALL_CXXFLAGS) -o $@ $^
 
 sums.c : sums.h
