@@ -98,7 +98,7 @@ print_csv_results (const std::vector<exp_result> &results, const char* name)
 int
 main ()
 {
-	constexpr size_t N = 1 << 29;
+	constexpr size_t N = 1 << 24;
 	
 	struct sum_command const sum_commands[] = {
 		SUM_COMMAND (seq),
